@@ -1,9 +1,0 @@
-<resources>
-    <color name="desk">#17120E</color>
-    <color name="ic_launcher_background">#1F5A31</color>
-    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/desk</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
-    </style>
-</resources>
