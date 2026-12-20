@@ -129,8 +129,7 @@ class Store(ctx: Context) {
 
     fun onStopped() {
         saveNormal()
-        busy = false
-        if (mode != Mode.NOTEBOOK && mode != Mode.OPENING) lock()
+        saveGoon()
     }
 }
 
